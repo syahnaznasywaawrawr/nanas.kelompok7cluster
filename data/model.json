@@ -1,0 +1,182 @@
+{
+  "name": "K-Means Balanced",
+  "year": 2025,
+  "features": [
+    "Larceny_Theft_Rate",
+    "Burglary_Rate",
+    "Robbery_Rate",
+    "Aggravated_Assault_Rate",
+    "Motor_Vehicle_Theft_Rate",
+    "Census_Population",
+    "Population_Growth_Rate",
+    "Median_Household_Income"
+  ],
+  "log_features": [
+    "Larceny_Theft_Rate",
+    "Burglary_Rate",
+    "Robbery_Rate",
+    "Aggravated_Assault_Rate",
+    "Motor_Vehicle_Theft_Rate",
+    "Census_Population",
+    "Median_Household_Income"
+  ],
+  "center": [
+    6.583542189726859,
+    4.707451321970146,
+    0.0,
+    4.752656450416423,
+    4.253829124770181,
+    8.760766624241956,
+    0.0603318250377073,
+    11.10054147651627
+  ],
+  "scale": [
+    1.3320459383076102,
+    1.6214591536219944,
+    3.350998574042569,
+    1.8059212177726454,
+    2.2151200251361174,
+    2.107063466919384,
+    1.15622209053598,
+    0.5199645141131128
+  ],
+  "weights": [
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.16666666666666666,
+    0.16666666666666666,
+    0.16666666666666666
+  ],
+  "centroids": [
+    [
+      -0.06381722286991003,
+      -0.08140335425182572,
+      0.1493474400164656,
+      -0.07839976092107848,
+      -0.09809675635624013,
+      0.08729482287165613,
+      2.2979660957264736,
+      0.1914328620448591
+    ],
+    [
+      -0.6350180646750077,
+      -0.6454732643826195,
+      0.015159835791262455,
+      -0.5593503079794951,
+      -0.45584298193880635,
+      -0.26362421297802735,
+      -0.005125197149773664,
+      0.01893501235765106
+    ],
+    [
+      0.05287878159120957,
+      0.04408411843392818,
+      0.19448432212069366,
+      0.017261311906134738,
+      -0.005557623654445898,
+      0.08777464330818574,
+      0.05630397634143858,
+      0.021822715679256956
+    ]
+  ],
+  "risk_cut": 48.96695943120033,
+  "opportunity_cut": 50.28579394953297,
+  "metrics": {
+    "Silhouette": 0.37075407023001017,
+    "Coverage": 1.0,
+    "Min_Share": 0.04628467865607138
+  },
+  "clusters": [
+    {
+      "id": 0,
+      "count": 332,
+      "risk": 46.691760769552495,
+      "opportunity": 76.23727868395372,
+      "recommendation": "Priority Expansion",
+      "medians": {
+        "Larceny_Theft_Rate": 625.9417832768225,
+        "Burglary_Rate": 102.79578545279921,
+        "Robbery_Rate": 4.291306998413692,
+        "Aggravated_Assault_Rate": 101.41873836673804,
+        "Motor_Vehicle_Theft_Rate": 56.87101847322792,
+        "Census_Population": 10110.0,
+        "Population_Growth_Rate": 5.136681691920269,
+        "Median_Household_Income": 83343.0
+      },
+      "selected_rate": 952.312293887568
+    },
+    {
+      "id": 1,
+      "count": 1477,
+      "risk": 20.1547469677959,
+      "opportunity": 36.67689019006459,
+      "recommendation": "Selective Expansion",
+      "medians": {
+        "Larceny_Theft_Rate": 151.50695308695416,
+        "Burglary_Rate": 0.0,
+        "Robbery_Rate": 0.0,
+        "Aggravated_Assault_Rate": 0.0,
+        "Motor_Vehicle_Theft_Rate": 0.0,
+        "Census_Population": 1603.0,
+        "Population_Growth_Rate": -0.0758150113722517,
+        "Median_Household_Income": 65132.0
+      },
+      "selected_rate": 247.44308808973932
+    },
+    {
+      "id": 2,
+      "count": 5364,
+      "risk": 56.97894883591245,
+      "opportunity": 52.75570426135044,
+      "recommendation": "Strategic Expansion",
+      "medians": {
+        "Larceny_Theft_Rate": 942.2578022061823,
+        "Burglary_Rate": 145.9110647514359,
+        "Robbery_Rate": 10.855759892939773,
+        "Aggravated_Assault_Rate": 153.79570099718413,
+        "Motor_Vehicle_Theft_Rate": 92.36285283568425,
+        "Census_Population": 9170.5,
+        "Population_Growth_Rate": 0.04378791746760725,
+        "Median_Household_Income": 65435.5
+      },
+      "selected_rate": 1430.9686146959589
+    }
+  ],
+  "sklearn_version": "1.8.0",
+  "seed": 42,
+  "n_init": 20,
+  "reference_count": 7173,
+  "comparison": [
+    {
+      "name": "K-Means balanced",
+      "k": 3,
+      "coverage": 1,
+      "silhouette": 0.3708,
+      "min_share": 0.0463
+    },
+    {
+      "name": "K-Means equal",
+      "k": 3,
+      "coverage": 1,
+      "silhouette": 0.373,
+      "min_share": 0.0454
+    },
+    {
+      "name": "Ward",
+      "k": 2,
+      "coverage": 1,
+      "silhouette": 0.28,
+      "min_share": 0.2928
+    },
+    {
+      "name": "DBSCAN",
+      "k": 4,
+      "coverage": 0.9615,
+      "silhouette": 0.4131,
+      "min_share": 0.0029
+    }
+  ]
+}
